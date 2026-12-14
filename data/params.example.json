@@ -1,0 +1,19 @@
+{
+  "_note": "参数区间取自公开文献(见 sources);模型简化,非全流程;结论为量级示意。",
+  "_benchmark": "MDA 无成熟产业，催化剂积碳失活再生为卡点",
+  "_ranges": [
+    "ch4_conv",
+    "benzene_sel"
+  ],
+  "unit": "% 苯收率/单程",
+  "seed": 20261214,
+  "n_monte": 5000,
+  "ch4_conv": {
+    "min": 0.3,
+    "max": 0.6
+  },
+  "benzene_sel": {
+    "min": 0.4,
+    "max": 0.8
+  }
+}
